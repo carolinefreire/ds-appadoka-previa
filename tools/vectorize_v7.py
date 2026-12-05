@@ -7,7 +7,7 @@ from pathlib import Path
 import argparse, cv2, numpy as np
 from PIL import Image
 
-SOURCE="design-system-appadoka-v7-detalhes-corrigidos(2)-1.png"
+SOURCE="assets/importados/appadoka-beta/src/design-system/appadoka/design-system-appadoka-v7-detalhes-corrigidos(2)-1.png"
 # Normalized boxes are preliminary and must be verified against the source
 REGIONS={
  "bread-symbol":(0.025,0.022,0.30,0.205),

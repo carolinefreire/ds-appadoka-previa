@@ -4,7 +4,7 @@ on:
   push:
     paths:
       - 'tools/vectorize_v7.py'
-      - 'design-system-appadoka-v7-detalhes-corrigidos(2)-1.png'
+      - 'assets/importados/appadoka-beta/src/design-system/appadoka/design-system-appadoka-v7-detalhes-corrigidos(2)-1.png'
       - '.github/workflows/vectorize-v7.yml'
 jobs:
   vectorize:
